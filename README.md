@@ -22,13 +22,17 @@
 
 ---
 
-## Запуск в IntelliJ IDEA
+## Из IntelliJ IDEA
 
-1. Откройте IntelliJ IDEA Community Edition.
-2. **File → Open** → выберите корневую папку проекта.
-3. Убедитесь, что JDK 17+ настроен: **File → Project Structure → Project → SDK**.
-4. Перейдите к файлу `src/com/moderntech/ecommerce/main/ECommerceApp.java`.
-5. Нажмите зелёную кнопку ▶ рядом с методом `main` или используйте **Shift+F10**.
+1. File → Open → выбрать папку проекта
+2. Указать `src` как Sources Root (правой кнопкой → Mark Directory as → Sources Root)
+3. Запустить `ECommerceApp.java` (правой кнопкой → Run)
+
+## Из командной строки
+
+cd src
+javac com/moderntech/ecommerce/main/ECommerceApp.java com/moderntech/ecommerce/models/*.java com/moderntech/ecommerce/payment/*.java com/moderntech/ecommerce/enums/*.java
+java com.moderntech.ecommerce.main.ECommerceApp
 
 ---
 
